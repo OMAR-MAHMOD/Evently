@@ -1,0 +1,17 @@
+{ 
+    "personalizeYourExperience": "خصص تجربتك",
+    "personalizeYourExperienceMessage": "اختر السمة واللغة المفضلة لديك للبدء بتجربة مريحة ومصممة خصيصًا تناسب أسلوبك.",
+    "language": "اللغة", 
+    "theme": "السمة", 
+    "letsGo": "هيا بنا" ,
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "forgotPassword": "هل نسيت كلمة المرور؟",
+    "login": "تسجيل الدخول", 
+    "dontHaveAnAccount": "ليس لديك حساب؟",
+    "createAccount": "إنشاء حساب",
+    "or": "أو", 
+    "loginWithgoogle": "تسجيل الدخول باستخدام جوجل"
+
+
+}

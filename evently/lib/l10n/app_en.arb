@@ -1,0 +1,17 @@
+{ 
+    "personalizeYourExperience": "Personalize Your Experience",
+    "personalizeYourExperienceMessage":"Choose your preferred theme and language to get started with a comfortable, tailored experience that suits your style.",
+    "language": "Language", 
+    "theme": "Theme", 
+    "letsGo": "Let’s Go",
+     "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot Password?",
+    "login": "Login", 
+    "dontHaveAnAccount":" Don't have an account?",
+   
+    "createAccount": "Create Account",
+    "or": "Or", 
+    "loginWithgoogle": "Login with Google" 
+
+}
